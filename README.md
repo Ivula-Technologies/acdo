@@ -7,7 +7,7 @@ Stack: Vite + React + TypeScript + Tailwind CSS v4.
 ```bash
 npm install
 npm run dev      # local dev server
-npm run build    # production build into dist/
+npm run build    # production build into dist/ (set BASE_PATH=/acdo/ for a sub-path)
 ```
 
 All page text lives in `src/data.ts`; images are in `public/images`.
@@ -17,3 +17,6 @@ All page text lives in `src/data.ts`; images are in `public/images`.
 - Add photos for the John Omondi and Mary Atieno testimonials (initials show for now).
 - Connect the newsletter form (`src/components/Newsletter.tsx`) to a mailing service.
 - Set ACDO's real Facebook, Twitter and Instagram links in `src/data.ts`.
+
+## Preview
+Every push to `main` deploys a preview to GitHub Pages via `.github/workflows/pages.yml`.

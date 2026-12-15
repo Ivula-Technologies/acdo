@@ -45,7 +45,7 @@ export const focusAreas: FocusArea[] = [
     footerLabel: "Climate Adaptation",
     summary:
       "We join the global quest to save the planet by reducing pollution, safeguarding water resources, and enriching ecosystems through nature-based solutions.",
-    image: "/images/focus/climate.jpg",
+    image: "images/focus/climate.jpg",
     icon: Leaf,
     body: [
       "ACDO-West Kenya joins the global quest to save the planet by contributing to efforts aimed at: reducing pollution, safeguarding water resources and enrichment of the ecosystem by promotion of nature based solutions, environment friendly farming practices, organic farming and research-based crop species.",
@@ -59,7 +59,7 @@ export const focusAreas: FocusArea[] = [
     footerLabel: "Health Promotion",
     summary:
       "We support both private and public health service providers through policy advocacy and improving accessibility of health services at the grassroot level.",
-    image: "/images/focus/health.jpg",
+    image: "images/focus/health.jpg",
     icon: HeartPulse,
     body: [
       "ACDO-West Kenya supports both private and public health service providers through participation and promotion of policies that will result into better services. This is achieved through policy advocacy and offering technical support to the structures and health systems that have been established.",
@@ -81,7 +81,7 @@ export const focusAreas: FocusArea[] = [
     footerLabel: "Economic Empowerment",
     summary:
       "We focus on women and young people as sustainable change agents, supporting them through revolving fund schemes and labor force in group work.",
-    image: "/images/focus/economic.jpg",
+    image: "images/focus/economic.jpg",
     icon: TrendingUp,
     body: [
       "Globally the women population has proven sustainable change agents especially in set ups where orphans and the vulnerable populations are concerned, this has informed our leaning towards women and young people who possess the potential to further strategies and interventions implemented. In fact, sixty percent of farm related activities, revolving fund schemes and labour force in group work has been the preserve of this category.",
@@ -104,7 +104,7 @@ export const focusAreas: FocusArea[] = [
     footerLabel: "Smart Agriculture",
     summary:
       "We improve agricultural productivity and profitability through innovation, technology, and environment-friendly farming practices.",
-    image: "/images/focus/agriculture.jpg",
+    image: "images/focus/agriculture.jpg",
     icon: Sprout,
     body: [
       "ACDO-West Kenya is committed to increasing and improving agricultural productivity and profitability through innovation and technology. Our smart agriculture initiatives focus on sustainable farming practices that are both environmentally friendly and economically viable.",
@@ -129,7 +129,7 @@ export const focusAreas: FocusArea[] = [
     footerLabel: "Education",
     summary:
       "We focus on holistic education as a pathway to community development, equipping present and future generations for unprecedented opportunities.",
-    image: "/images/focus/education.jpg",
+    image: "images/focus/education.jpg",
     icon: GraduationCap,
     body: [
       "The best leverage to any given people is knowledge and skills inculcation, this opens to the society a wide vista for improvement in areas of concern: health, food security, and general development. This is the basis for ACDO's focus on holistic education as one way to foster community development.",
@@ -143,7 +143,7 @@ export const focusAreas: FocusArea[] = [
     footerLabel: "Mental Health",
     summary:
       "We provide affordable, appropriate, available and accessible mental health services, addressing various disorders and promoting wellbeing.",
-    image: "/images/focus/mental.jpg",
+    image: "images/focus/mental.jpg",
     icon: Brain,
     body: [
       "Using data collected we are able to come up with policy and best practice in the provision of affordable, appropriate, available and accessible mental health services. Until few years ago we have seen an increasing acknowledgement of the important role mental health plays in achieving global development goals, as illustrated by the inclusion of mental health in the Sustainable Development Goals.",
@@ -169,7 +169,7 @@ export const board: Member[] = [
   {
     name: "Dr. Victor Shikuku",
     role: "Board Chair",
-    photo: "/images/team/victor-shikuku.jpg",
+    photo: "images/team/victor-shikuku.jpg",
     profile: [
       { label: "Current Role", text: "Lecturer, Department of Physical Sciences, Kaimosi Friends University (KAFU)" },
       { label: "Education", text: "PhD, MSc, BSc in Chemistry (Maseno University)" },
@@ -180,7 +180,7 @@ export const board: Member[] = [
   {
     name: "Dr. Samuel Aguyo",
     role: "Board Secretary/Executive Director",
-    photo: "/images/team/samuel-aguyo.jpg",
+    photo: "images/team/samuel-aguyo.jpg",
     profile: [
       { label: "Current Role", text: "Director and Lecturer, Kisii University" },
       { label: "Education", text: "PhD & MBA (Management Information Systems — University of Nairobi), BA (Socioeconomics — Lucknow University), Diploma in ICT" },
@@ -191,7 +191,7 @@ export const board: Member[] = [
   {
     name: "Maria Ogoi",
     role: "Board Treasurer",
-    photo: "/images/team/maria-ogoi.jpg",
+    photo: "images/team/maria-ogoi.jpg",
     profile: [
       { label: "Current Role", text: "Finance Officer, Mercy Corps" },
       { label: "Education", text: "Bachelor’s degree in Accounting" },
@@ -202,7 +202,7 @@ export const board: Member[] = [
   {
     name: "Dr. Marilyn Apella",
     role: "Board Member",
-    photo: "/images/team/marilyn-apella.jpg",
+    photo: "images/team/marilyn-apella.jpg",
     profile: [
       { label: "Current Role", text: "Academic & Researcher" },
       { label: "Education", text: "PhD (Planning — Maseno University), MA (Project Planning & Management), BA (Housing & Interior Design), BA (Music with IT)" },
@@ -212,7 +212,7 @@ export const board: Member[] = [
   {
     name: "Joan Aikan",
     role: "Board Member",
-    photo: "/images/team/joan-aikan.jpg",
+    photo: "images/team/joan-aikan.jpg",
     profile: [
       { label: "Current Role", text: "Public Administrator" },
       { label: "Education", text: "MBA, Bachelor’s in Public Administration" },
@@ -223,7 +223,7 @@ export const board: Member[] = [
   {
     name: "James Okura",
     role: "Board Member",
-    photo: "/images/team/james-okura.jpg",
+    photo: "images/team/james-okura.jpg",
     profile: [
       { label: "Current Role", text: "Head of ICT Department, Nyakach Technical and Vocational College" },
       { label: "Education", text: "MBA (Management of Information Systems), Bachelor’s in Computer Science" },
@@ -236,7 +236,7 @@ export const management: Member[] = [
   {
     name: "Sheila Okeyo",
     role: "Programs Manager",
-    photo: "/images/team/sheila-okeyo.jpg",
+    photo: "images/team/sheila-okeyo.jpg",
     profile: [
       { label: "Current Role", text: "Programs Manager, ACDO" },
       { label: "Education", text: "Master of Public Health (Maseno University — Ongoing), BA (Sociology — Moi University)" },
@@ -246,7 +246,7 @@ export const management: Member[] = [
   {
     name: "Edward Miller",
     role: "Program Associate",
-    photo: "/images/team/edward-miller.jpg",
+    photo: "images/team/edward-miller.jpg",
     profile: [
       { label: "Current Role", text: "Program Associate" },
       { label: "Education", text: "BA (Sociology — Maseno University)" },
@@ -256,7 +256,7 @@ export const management: Member[] = [
   {
     name: "Christine Buuri",
     role: "Program Associate",
-    photo: "/images/team/christine-buuri.jpg",
+    photo: "images/team/christine-buuri.jpg",
     profile: [
       { label: "Current Role", text: "Program Associate" },
       { label: "Education", text: "Master’s in Education (Early Childhood), Bachelor’s in Counselling Psychology" },
@@ -269,7 +269,7 @@ export const testimonials = [
   {
     name: "Jane Akinyi",
     role: "Community Member, Kisumu County",
-    photo: "/images/team/jane-akinyi.jpg" as string | undefined,
+    photo: "images/team/jane-akinyi.jpg" as string | undefined,
     quote:
       "ACDO's climate adaptation program has transformed our community. The tree planting initiative has not only beautified our area but also improved our local climate.",
   },
@@ -290,6 +290,6 @@ export const testimonials = [
 ];
 
 export const gallery = Array.from({ length: 10 }, (_, i) => ({
-  src: `/images/gallery/gallery-${i + 1}.jpg`,
+  src: `images/gallery/gallery-${i + 1}.jpg`,
   alt: `Gallery ${i + 1}`,
 }));

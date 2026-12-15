@@ -1,7 +1,7 @@
 export default function Hero() {
   return (
     <section className="relative flex min-h-[640px] items-center overflow-hidden pt-20">
-      <img src="/images/hero.jpg" alt="" className="absolute inset-0 h-full w-full object-cover" />
+      <img src="images/hero.jpg" alt="" className="absolute inset-0 h-full w-full object-cover" />
       <div className="absolute inset-0 bg-gradient-to-r from-brand/90 via-brand/70 to-brand/40" />
       <div className="relative mx-auto w-full max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
         <div className="max-w-2xl text-white">

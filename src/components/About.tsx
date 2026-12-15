@@ -30,7 +30,7 @@ export default function About() {
           <div className="absolute -left-6 -top-6 h-32 w-32 rounded-full bg-lime/20" />
           <div className="absolute -bottom-6 -right-6 h-40 w-40 rounded-full bg-accent/15" />
           <img
-            src="/images/about.jpg"
+            src="images/about.jpg"
             alt="ACDO West Kenya community work"
             className="relative w-full rounded-2xl object-cover shadow-xl"
           />
