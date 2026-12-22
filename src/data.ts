@@ -230,6 +230,30 @@ export const board: Member[] = [
       { label: "Expertise", text: "ICT infrastructure, communication systems, digital content creation, project M&E, and digital transformation initiatives." },
     ],
   },
+  {
+    name: "Dr. Rosebenter Owuor",
+    role: "Board Member",
+    photo: "images/team/rosebenter-owuor.jpg",
+    profile: [
+      { label: "Current Role", text: "Lecturer and Chair, Department of Nursing Education, Leadership & Research, Maseno University" },
+      { label: "Education", text: "PhD (Nursing Science — University of Nairobi), MSc Nursing (Chiang Mai University, Thailand), BSc Nursing (University of Eastern Africa, Baraton)" },
+      { label: "Expertise", text: "Over 15 years in nursing research and education, health systems management, implementation research, policy and advocacy, systematic reviews, and monitoring and evaluation." },
+      { label: "Research", text: "Burnout and quality of work life among nurses, maternal health, and evidence reviews for Cochrane and other systematic reviews." },
+      { label: "Notable Roles", text: "Advisory board member on a grant testing MARBAR-Africa, a dashboard for improving psychotherapy outcomes in public health care; member of the Sigma Theta Tau International Nursing Honor Society." },
+    ],
+  },
+  {
+    name: "Dr. Eric Magero",
+    role: "Board Member",
+    photo: "images/team/placeholder.svg",
+    profile: [
+      { label: "Current Role", text: "Lecturer, Department of Applied Statistics, Financial Mathematics and Actuarial Sciences, Jaramogi Oginga Odinga University of Science and Technology (JOOUST)" },
+      { label: "Education", text: "PhD (Applied Statistics — JOOUST), MSc (Actuarial Science — University of Nairobi), BSc (Actuarial Science with IT — JOOUST); Certified Professional Mediator (Peace and Mediation Africa)" },
+      { label: "Expertise", text: "Actuarial science, financial mathematics, statistical and mathematical modelling, investment and financial risk, curriculum development, and mediation." },
+      { label: "Research", text: "Led community research on malaria in Western Kenya, HIV/AIDS awareness in Migori County, and the challenges facing learners with special needs in Kenya." },
+      { label: "Membership", text: "The Actuarial Society of Kenya (TASK)" },
+    ],
+  },
 ];
 
 export const management: Member[] = [
