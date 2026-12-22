@@ -1,0 +1,102 @@
+.gallery-section {
+  padding: 4rem 0;
+  background-color: var(--white);
+}
+
+.container {
+  /* If you have a global container class, ensure it has max-width and margin auto */
+  max-width: 1200px; /* Example: adjust as needed */
+  margin: 0 auto;
+  padding: 0 15px; /* Add some horizontal padding */
+}
+
+.gallery-title {
+  font-size: 2.5rem; /* Slightly larger title */
+  font-weight: 700;
+  color: var(--primary-green);
+  text-align: center;
+  margin-bottom: 0.75rem; /* Adjusted margin */
+}
+
+.gallery-subtitle {
+  font-size: 1.25rem; /* Slightly larger subtitle */
+  color: var(--text-dark);
+  text-align: center;
+  margin-bottom: 3rem; /* More space below subtitle */
+}
+
+/* Remove gallery-grid display properties, as slick handles layout */
+/* .gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+} */
+
+.slider-container {
+  margin: 0 auto; /* Center the slider */
+  max-width: 90%; /* Adjust max-width as needed for your layout */
+  /* This container helps control the overall width of the slider */
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: var(--border-radius-lg); /* Slightly more rounded corners */
+  box-shadow: var(--shadow-md); /* Stronger shadow */
+  margin: 10px; /* Add margin around each slide for spacing within the slider */
+}
+
+.gallery-image {
+  width: 100%;
+  height: 300px; /* Keep consistent height */
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.gallery-image:hover {
+  transform: scale(1.03); /* Slightly less intense zoom on hover */
+}
+
+/* Customizing Slick Slider Arrows */
+.slick-prev:before,
+.slick-next:before {
+  color: var(--primary-green) !important; /* Make arrows green */
+  font-size: 30px !important; /* Larger arrows */
+}
+
+.slick-prev,
+.slick-next {
+  z-index: 1; /* Ensure arrows are above images */
+  width: 40px; /* Adjust arrow button size */
+  height: 40px;
+}
+
+.slick-prev {
+  left: -40px; /* Move arrow slightly outside the slider */
+}
+
+.slick-next {
+  right: -40px; /* Move arrow slightly outside the slider */
+}
+
+/* Customizing Slick Slider Dots */
+.slick-dots li button:before {
+  font-size: 12px !important; /* Larger dots */
+  color: var(--secondary-green) !important; /* Green dots */
+}
+
+.slick-dots li.slick-active button:before {
+  color: var(--primary-green) !important; /* Active dot color */
+}
+
+/* Ensure these variables are defined in your global CSS or a separate variables file */
+:root {
+  --primary-green: #0d6635;
+  --secondary-green: #38a169;
+  --gray-50: #f9fafb;
+  --white: #ffffff;
+  --text-dark: #374151;
+  --border-radius: 0.25rem; /* 4px */
+  --border-radius-lg: 0.5rem; /* 8px */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}

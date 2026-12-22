@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@source not "../original-site";
 
 @theme {
   --color-brand: #0e6b37;

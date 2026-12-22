@@ -1,0 +1,252 @@
+.team {
+  background-color: var(--gray-50);
+  padding: 4rem 0; /* Added padding for overall section */
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem; /* Adjusted margin for better spacing */
+}
+
+.section-title {
+  font-size: 2.5rem; /* Increased font size for main title */
+  font-weight: 700;
+  color: var(--text-dark); /* Using a darker text color */
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-muted); /* Using a muted text color for subtitle */
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* New styling for sub-section titles */
+.team-section-title-wrapper {
+  text-align: center;
+  margin-top: 3rem; /* Space above sub-section title */
+  margin-bottom: 2rem; /* Space below sub-section title */
+}
+
+.team-section-title {
+  font-size: 2rem; /* Size for "Board Members" and "Leadership Team" */
+  font-weight: 600;
+  color: var(--primary-green); /* Using primary green for emphasis */
+  position: relative;
+  display: inline-block; /* Allows for underline effect */
+}
+
+.team-section-title::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background-color: var(--secondary-green); /* Underline color */
+  border-radius: 2px;
+}
+
+
+.team-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.team-card {
+  background-color: var(--white);
+  border-radius: var(--border-radius-xl);
+  box-shadow: var(--shadow-sm);
+  padding: 1.5rem;
+  text-align: center;
+  transition: box-shadow 0.3s ease-in-out; /* Smoother transition */
+  display: flex; /* Flexbox for alignment */
+  flex-direction: column; /* Stack items vertically */
+  align-items: center; /* Center items horizontally */
+}
+
+.team-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-5px); /* Slight lift on hover */
+}
+
+.team-avatar {
+  width: 8rem; /* Increased size for better photo display */
+  height: 8rem; /* Increased size for better photo display */
+  background-color: rgba(13, 102, 53, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  overflow: hidden; /* Crucial for circular image */
+  border: 3px solid var(--primary-green); /* Add a border around the avatar */
+}
+
+.team-avatar-icon {
+  color: var(--primary-green);
+}
+
+.team-member-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures the image covers the circle without distortion */
+  border-radius: 50%; /* Make the image itself circular */
+}
+
+.team-name {
+  font-size: 1.35rem; /* Slightly larger name font */
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  color: var(--text-dark);
+}
+
+.team-position {
+  color: var(--secondary-green);
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.team-divider {
+  height: 1px;
+  width: 4rem;
+  background-color: var(--gray-200);
+  margin: 0 auto 1rem;
+}
+
+.view-details-btn {
+  margin-top: auto; /* Pushes button to the bottom of the card */
+  background-color: var(--primary-green);
+  color: var(--white);
+  border: none;
+  padding: 0.75rem 1.5rem; /* Increased padding for button */
+  border-radius: var(--border-radius-lg); /* Slightly more rounded button */
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: 500;
+}
+
+.view-details-btn:hover {
+  background-color: #0a6635; /* Darker green on hover */
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6); /* Slightly darker overlay */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal {
+  background-color: var(--white);
+  padding: 2.5rem; /* Increased padding */
+  border-radius: var(--border-radius-xl);
+  box-shadow: var(--shadow-lg);
+  max-width: 550px; /* Slightly wider modal */
+  width: 90%;
+  text-align: left; /* Align modal text to left */
+  position: relative;
+  animation: fadeIn 0.3s ease-out; /* Smoother animation */
+}
+
+.modal-close {
+  position: absolute;
+  top: 1.2rem;
+  right: 1.2rem;
+  background: var(--gray-100);
+  border: none;
+  border-radius: 50%;
+  width: 2.2rem; /* Slightly larger close button */
+  height: 2.2rem; /* Slightly larger close button */
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s;
+  font-size: 1.2rem; /* Larger 'x' */
+  color: var(--text-dark);
+}
+
+.modal-close:hover {
+  background: var(--gray-200);
+}
+
+.modal h4 {
+  margin-bottom: 0.75rem; /* Adjusted margin */
+  font-size: 1.8rem; /* Larger heading in modal */
+  font-weight: 700;
+  color: var(--primary-green); /* Green for modal name */
+  text-align: center; /* Center the name in the modal */
+}
+
+.modal-position {
+  color: var(--secondary-green);
+  margin-bottom: 1.5rem; /* More space below position */
+  font-size: 1.1rem;
+  text-align: center; /* Center the position in the modal */
+}
+
+.modal p {
+  margin-bottom: 0.8rem; /* Consistent spacing for paragraphs */
+  color: var(--text-dark);
+  line-height: 1.6; /* Better readability */
+}
+
+.modal p strong {
+  color: var(--primary-dark); /* Emphasize strong text */
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px); /* More pronounced animation */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .team-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Variables (ensure these are defined in your main CSS or a variables file) */
+:root {
+  --primary-green: #0d6635;
+  --secondary-green: #38a169;
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --white: #ffffff;
+  --text-dark: #374151;
+  --text-muted: #6b7280;
+  --primary-dark: #1f2937; /* A darker shade for strong text in modal */
+
+  --border-radius: 0.25rem; /* 4px */
+  --border-radius-lg: 0.5rem; /* 8px */
+  --border-radius-xl: 0.75rem; /* 12px */
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}

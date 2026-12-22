@@ -276,14 +276,14 @@ export const testimonials = [
   {
     name: "John Omondi",
     role: "Entrepreneur, Homa Bay County",
-    photo: undefined as string | undefined,
+    photo: "images/team/john-omondi.jpg" as string | undefined,
     quote:
       "The economic empowerment program has helped me start my own small business. The financial literacy training was particularly helpful in managing my finances.",
   },
   {
     name: "Mary Atieno",
     role: "Health Worker, Migori County",
-    photo: undefined as string | undefined,
+    photo: "images/team/mary-atieno.jpg" as string | undefined,
     quote:
       "The mental health awareness campaigns by ACDO have helped reduce stigma in our community. More people are now seeking help for mental health issues.",
   },
